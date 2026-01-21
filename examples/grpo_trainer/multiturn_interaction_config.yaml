@@ -1,0 +1,4 @@
+interaction:
+  - name: "multiturn"
+    class_name: "verl.interactions.multiturn_interaction.MultiTurnInteraction"
+    config: {}
