@@ -67,10 +67,10 @@ python3 -m verl.trainer.main_ppo \
     trainer.experiment_name='multiturn_reasoning' \
     trainer.n_gpus_per_node=8 \
     trainer.nnodes=1 \
-    trainer.save_freq=50 \
-    trainer.test_freq=50 \
-    data.train_files=/workspace/pangyunhe/project/crossnd/api/ark_batch_inf/cot_output/cot_output/clean_rl.parquet \
-    data.val_files=/workspace/pangyunhe/project/crossnd/api/ark_batch_inf/cot_output/cot_output/valid_data.parquet \
+    trainer.save_freq=10 \
+    trainer.test_freq=10 \
+    data.train_files=${PROJECT_DIR}/data/crossnd-cot-kddcup/clean_rl.parquet \
+    data.val_files=${PROJECT_DIR}/data/crossnd-cot-kddcup/valid_data.parquet \
     trainer.total_epochs=8 \
     custom_reward_function.path=verl/utils/reward_score/multiturnnd.py \
     custom_reward_function.name=compute_score \
